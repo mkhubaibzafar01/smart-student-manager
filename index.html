@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>smart-student-manager</title>
+    <link rel="styleSheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header>
+            <h1><i class="fas fa-user-graduate"></i> Smart Student Manager</h1>
+            <button id="theme-toggle" class="btn-icon">
+                <i class="fas fa-moon"></i>
+            </button>
+        </header>
+
+        <!-- Stats & Search -->
+        <div class="top-bar">
+            <div class="stats">
+                Total Students: <span id="total-count">0</span>
+            </div>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Search students by name...">
+            </div>
+        </div>
+
+        <!-- Input Form -->
+        <section class="form-container">
+            <form id="student-form">
+                <div class="input-group">
+                    <input type="text" id="name-input" placeholder="Student Name" required>
+                    <input type="text" id="course-input" placeholder="Course Name" required>
+                    <input type="number" id="age-input" placeholder="Age" required>
+                </div>
+                <button type="submit" id="add-btn" class="btn-primary">
+                    <i class="fas fa-plus"></i> Add Student
+                </button>
+            </form>
+        </section>
+
+        <!-- Students Display Area -->
+        <main>
+            <div id="student-list" class="grid-container">
+             
+            </div>
+            
+            <!-- Empty State Message -->
+            <div id="empty-msg" class="empty-state">
+                <i class="fas fa-folder-open"></i>
+                <p>No Students Found</p>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
